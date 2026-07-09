@@ -1,0 +1,39 @@
+# Core async
+asyncio-throttle>=1.0.2
+
+# Excel
+openpyxl>=3.1.2
+
+# Browser automation (Playwright provider)
+playwright>=1.40.0
+
+# HTTP client (Gemini API, OpenAI, scraping)
+httpx>=0.27.0
+
+# Configuration & validation
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+python-dotenv>=1.0.0
+
+# Rich terminal UI (dashboard)
+rich>=13.7.0
+
+# Phone validation
+phonenumbers>=8.13.0
+
+# Email validation (MX check)
+pyIsEmail>=1.1.0
+
+# HTML parsing (scraper)
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+
+# Testing
+pytest>=8.0.0
+pytest-asyncio>=0.23.0
+
+# Type hints
+typing-extensions>=4.9.0
+
+# Resource usage (adaptive pool)
+psutil>=5.9.0
